@@ -1,0 +1,1 @@
+const e="Damage Recall",a="Low",t="Enables the damage from the previous day to be recalled after exiting the tavern.",o="1.0.0",n="DamageRecall.dll",s=["screenshot1.png","screenshot2.png","screenshot3.png"],c={name:e,author:"Low",description:t,version:o,dllFile:n,screenshots:s};export{a as author,c as default,t as description,n as dllFile,e as name,s as screenshots,o as version};
